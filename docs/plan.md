@@ -25,7 +25,7 @@ when the first dated acquisition is assigned, the source owner preserves the sch
 
 on the installed seasons, **v2-16 is the quickest new player view**. it shows both teammates together and each apart in games both dressed for the same club. it needs neither a new fit nor v2-01. the first card fix in v2-04 is to label each goalie csv row with its actual shot population. [teammate evidence](research/v1-review.md#one-pair-two-game-selections) · [csv reproducer](issues/goalie-export-population.md)
 
-**v2-14 takes priority for new modeling.** use completed seasons to estimate dated skater effects on 5v5 attempt rates for and against. show two dates for the same player from one fit. this work can proceed independently of the current-season refit and benchmark results. use one integrator for shared interface changes and schedule one large macbook build, preparation or fit at a time. [dated-ability acceptance](issues/retrospective-player-ability.md)
+**v2-14 takes priority for new modeling.** use completed seasons to estimate dated skater effects on 5v5 attempt rates for and against. show two dates for the same player from one fit. this work can proceed independently of the current-season refit and benchmark results. use one integrator for shared interface changes. [dated-ability acceptance](issues/retrospective-player-ability.md)
 
 ## remaining v2 pr boundaries
 
